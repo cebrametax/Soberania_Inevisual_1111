@@ -1,0 +1,24 @@
+<com.cebrameta.soberania.VistaPhi
+    android:id="@+id/vista_espiral"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:alpha="0" /> ```
+
+### 3. Activación Sincrónica (MainActivity.kt)
+Actualizamos la lógica para que, al presionar el botón, la espiral aparezca con un efecto de "fade-in" mientras suena la frecuencia.
+
+```kotlin
+// Dentro de btnActivar.setOnClickListener en MainActivity.kt
+btnActivar.setOnClickListener {
+    nucleo.activarResonancia(432.0, 11)
+    
+    val vistaEspiral = findViewById<VistaPhi>(R.id.vista_espiral)
+    
+    // Animación de manifestación visual
+    vistaEspiral.animate()
+        .alpha(1f)
+        .setDuration(1100) // Sincronizado con el 11
+        .withEndAction {
+            vistaEspiral.animate().alpha(0f).setStartDelay(8000).duration = 1100
+        }
+}

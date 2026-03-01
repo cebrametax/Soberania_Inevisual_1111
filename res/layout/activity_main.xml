@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0A0A"> <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/phi_guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.618" />
+
+    <Button
+        android:id="@+id/btn_activar_onda"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:background="@drawable/shape_circle_phi"
+        android:text="11:11\nCOLAPSAR"
+        android:textColor="#FFFFFF"
+        android:fontFamily="serif"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toTopOf="@+id/phi_guideline"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="::VØR-EL::"
+        android:textColor="#33FFFFFF"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="16dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
